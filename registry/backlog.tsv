@@ -1,0 +1,48 @@
+accession	suggested_study_id	chemistry	runs	fastq_gb	paired_rnaseq	suggested_profile	source	notes
+PRJNA1089235	(name on claim)	wgbs	52	482.6	same project	klone	ENA sweep 2026-12-01	DNA methylation modulates transcriptional noise in response to elevated pCO2 in the eastern oyster (Crassostrea virginica) | multi-assay (wgbs:26, rnaseq:26)
+PRJNA594029	(name on claim)	wgbs	47	275.4	same project	raven	ENA sweep 2026-12-01	Crassostrea virginica Raw sequence reads | multi-assay (wgbs:23, rnaseq:24)
+PRJNA449904	(name on claim)	wgbs	6	12.5	check	desktop	ENA sweep 2026-12-01	Effects of crude oil on DNA methylation in the Eastern oyster, Crassostrea virginica.
+PRJNA604121	(name on claim)	rrbs	80	33.7	same project	desktop	ENA sweep 2026-12-01	epigenetic and transcriptomic responses to Perkinsus marinus infection in the eastern oyster Crassostrea virginica. | multi-assay (rrbs:40, rnaseq:40)
+PRJNA488288	(name on claim)	rrbs	77	2.5	check	desktop	ENA sweep 2026-12-01	Crassostrea virginica Epigenomics
+PRJNA513384	(name on claim)	mbd	10	26.3	check	desktop	ENA sweep 2026-12-01	MBD-BSseq for Eastern oyster gonads after experimental ocean acidification exposure
+PRJNA933941	(name on claim)	wgs	435	793.8	check	klone	ENA sweep 2026-12-01	Whole genome sequencing for the Eastern oyster (Crassostrea virginica) for SNP array design
+PRJNA890664	(name on claim)	wgs	202	1635.6	check	klone	ENA sweep 2026-12-01	Eastern oyster genome resequencing for SNP discovery and array development
+PRJNA1549821	(name on claim)	wgs	129	160.3	check	raven	ENA sweep 2026-12-01	Genomic basis of local adaptation to salinity in a high dispersal marine invertebrate
+PRJNA951786	(name on claim)	wgs	90	614.8	check	klone	ENA sweep 2026-12-01	The Assembly, Resequencing, and Population Genomics of the Eastern Oyster Genome
+PRJNA376014	(name on claim)	wgs	79	264.9	same project	raven	ENA sweep 2026-12-01	Crassostrea virginica Genome sequencing and assembly | multi-assay (wgs:69, rnaseq:10)
+PRJNA717891	(name on claim)	wgs	6	1.7	check	desktop	ENA sweep 2026-12-01	Texas Oyster Mitochondrion Sequencing
+PRJNA1332763	(name on claim)	wgs	2	30.8	check	desktop	ENA sweep 2026-12-01	Crassostrea virginica isolate:SEPT_11B Genome sequencing | ENA strategies: Hi-C, WGS
+PRJNA971906	(name on claim)	wgs	1	2.1	check	desktop	ENA sweep 2026-12-01	Satellitome analysis of Crassostrea virginica
+PRJNA1280068	(name on claim)	radseq	803	48.9	check	desktop	ENA sweep 2026-12-01	Non-random mortality in an experimental oyster restoration
+PRJNA789883	(name on claim)	radseq	570	49.4	check	desktop	ENA sweep 2026-12-01	ddRAD of eastern oyster (Crassostrea virginica)
+PRJNA756884	(name on claim)	radseq	487	111.4	check	raven	ENA sweep 2026-12-01	Genome-wide analysis of acute low salinity tolerance in the eastern oyster Crassostrea virginica reveal major loci and potential of genomic selection for trait ...
+PRJNA765289	(name on claim)	radseq	132	268.9	check	raven	ENA sweep 2026-12-01	Crassostrea virginica Raw sequence reads
+PRJNA1074361	(name on claim)	radseq	36	28.5	check	desktop	ENA sweep 2026-12-01	Co-phylogeographic structure in a disease-causing parasite and its oyster host
+PRJNA1327452	(name on claim)	radseq	20	0.6	check	desktop	ENA sweep 2026-12-01	MethylRAD-seq of Crassostrea virginica whole body
+PRJNA590205	(name on claim)	rnaseq	62	87.0	self	raven	ENA sweep 2026-12-01	Variation in global transcriptomic response to Perkinsus marinus infection among Eastern oyster families highlights potential mechanisms of disease resistance
+PRJNA894694	(name on claim)	rnaseq	61	339.7	self	klone	ENA sweep 2026-12-01	Understanding Crassostrea virginica tolerance of Perkinsus marinus through global gene expression analysis
+PRJNA1049959	(name on claim)	rnaseq	48	310.3	self	klone	ENA sweep 2026-12-01	Exposure to plastic debris alters expression of biomineralization, immune, and stress-related genes in the eastern oyster (Crassostrea virginica)
+PRJNA1153018	(name on claim)	rnaseq	48	13.8	self	desktop	ENA sweep 2026-12-01	Transcriptomic Responses to Hypoxia in two Populations of Eastern Oyster with Differing Tolerance
+PRJNA691949	(name on claim)	rnaseq	44	60.0	self	desktop	ENA sweep 2026-12-01	Survival and transcriptomic responses to different Perkinsus marinus exposure methods in an Eastern oyster family
+PRJNA1052297	(name on claim)	rnaseq	40	85.2	self	raven	ENA sweep 2026-12-01	Oyster temperature stress 2013
+PRJNA1439917	(name on claim)	rnaseq	34	81.6	self	raven	ENA sweep 2026-12-01	Linking gene expression to sperm quality and cryotolerance in eastern oyster, Crassostrea virginica
+PRJNA1258576	(name on claim)	rnaseq	32	17.5	self	desktop	ENA sweep 2026-12-01	Pan-Mollusca sRNA Survey
+PRJNA1018915	(name on claim)	rnaseq	24	79.1	self	desktop	ENA sweep 2026-12-01	Sex-specific gene expression in eastern oyster (Crassostrea virginica) gonad and mantle
+PRJNA508205	(name on claim)	rnaseq	24	105.4	self	raven	ENA sweep 2026-12-01	Synergistic effects of temperature and salinity on the gene expression and physiology of Crassostrea virginica
+PRJNA719567	(name on claim)	rnaseq	24	96.8	self	raven	ENA sweep 2026-12-01	Transcriptomic signatures of temperature adaptation in the eastern oyster Crassostrea virginica
+PRJNA970795	(name on claim)	rnaseq	24	57.9	self	desktop	ENA sweep 2026-12-01	Effect of cyclic dinucleotides produced by cGAS-like receptors on gene expression in Crassostrea virginica
+PRJNA909786	(name on claim)	rnaseq	23	61.2	self	desktop	ENA sweep 2026-12-01	Ocean acidification pathogen challenge oyster
+PRJNA603627	(name on claim)	rnaseq	18	34.5	self	desktop	ENA sweep 2026-12-01	Eastern oyster response to bacteria in larval stages.
+PRJNA1263013	(name on claim)	rnaseq	17	65.0	self	desktop	ENA sweep 2026-12-01	Transcriptomic characterization of hemocytes in Crassostrea virginica
+PRJNA853280	(name on claim)	rnaseq	16	46.5	self	desktop	ENA sweep 2026-12-01	Crassostrea virginica transcriptome ocean acidification reciprocal transplant
+PRJNA807503	(name on claim)	rnaseq	15	5.4	self	desktop	ENA sweep 2026-12-01	Hydrocarbon exposure effect on energetic metabolism and immune response in Crassostrea virginica
+PRJNA248114	(name on claim)	rnaseq	12	29.8	self	desktop	ENA sweep 2026-12-01	Crassostrea virginica strain:GX3 and F3L Transcriptome or Gene expression
+PRJNA769054	(name on claim)	rnaseq	12	50.1	self	desktop	ENA sweep 2026-12-01	oyster hemolymph transcriptomes challenged with Perkinsus marinus and apoptosis modulators
+PRJNA762101	(name on claim)	rnaseq	6	18.2	self	desktop	ENA sweep 2026-12-01	Mantle transcriptome of eastern oyster Crassostrea virginica
+PRJNA378873	(name on claim)	rnaseq	5	31.7	self	desktop	ENA sweep 2026-12-01	Crassostrea virginica Transcriptome
+PRJNA778545	(name on claim)	rnaseq	5	3.5	self	desktop	ENA sweep 2026-12-01	Crassostrea Transcriptome or Gene expression
+PRJNA423022	(name on claim)	rnaseq	4	9.8	self	desktop	ENA sweep 2026-12-01	Expressed Exome Capture Sequencing (EecSeq): a method for cost-effective exome sequencing for all organisms with or without genomic resources | ENA strategies: RNA-Seq, Targeted-Capture
+PRJNA517955	(name on claim)	rnaseq	4	1.5	self	desktop	ENA sweep 2026-12-01	De novo transcriptome assembly of the Eastern oyster (Crassostrea virginica) exposed to crude oil
+PRJNA324848	(name on claim)	rnaseq	3	8.7	self	desktop	ENA sweep 2026-12-01	Crassostrea virginica Raw sequence reads
+PRJNA227565	(name on claim)	rnaseq	2	0.4	self	desktop	ENA sweep 2026-12-01	Eastern oyster transcriptome from different salinity regimes
+PRJNA82611	(name on claim)	rnaseq	1	3.8	self	desktop	ENA sweep 2026-12-01	Crassostrea virginica Transcriptome or Gene expression

@@ -1,0 +1,15 @@
+# Where per-sample methylomes, RNA-seq, WGS BAMs/VCFs, and other large outputs are kept.
+# They are never committed; each study's manifest lists every file's URL,
+# SHA-256 and size under `url_base`.
+version: "0.1.0"
+host: gannet
+hostname: gannet.fish.washington.edu
+path: /volume1/v1_web/project-virginica-genomics
+url_base: https://gannet.fish.washington.edu/v1_web/project-virginica-genomics
+upload_target: sr320@gannet.fish.washington.edu:/volume1/v1_web/project-virginica-genomics
+layout:
+  methylomes: "methylomes/<STUDY_ID>/<sample_id>/"
+  rnaseq: "rnaseq/<STUDY_ID>/<sample_id>/"
+  wgs: "wgs/<STUDY_ID>/<sample_id>/"
+  references: "reference/<ASSEMBLY>/"
+  raw: "raw/<ACCESSION>/"
