@@ -1,8 +1,6 @@
-# Study registration template. `whale start-study` copies this to
-# registry/studies/<STUDY_ID>.yaml on the study branch and fills study_id, the
-# accession and provenance. Fill the rest from the deposit (ENA/SRA metadata)
-# first and the paper second; leave a value null when neither states it.
-# Check with `whale validate-study registry/studies/<STUDY_ID>.yaml`.
+# Registration of JOHNSON2020_DERMO_RRBS. Values come from the deposit (ENA/SRA
+# metadata) first and the paper second; null means neither states it.
+# Check with `whale validate-study registry/studies/JOHNSON2020_DERMO_RRBS.yaml`.
 # See docs/adding_a_study.md.
 
 study_id: JOHNSON2020_DERMO_RRBS
@@ -10,53 +8,113 @@ aree_study_id: null
 
 accessions:
   bioproject: "PRJNA604121"
-  sra: null
+  sra: "SRP246310"
   ena: null
   geo: null
-  doi: null
+  doi: "10.3389/fmars.2020.00598"
   pmid: null
   other: null
 
-citation: null
+citation: >-
+  Johnson KM, Sirovy KA, Casas SM, La Peyre JF, Kelly MW (2020). Characterizing
+  the Epigenetic and Transcriptomic Responses to Perkinsus marinus Infection in
+  the Eastern Oyster Crassostrea virginica. Frontiers in Marine Science 7:598.
 species: "Crassostrea virginica"
-population: null
-original_assembly: null
+population: >-
+  Hatchery-reared offspring (spawned October 2016) of wild broodstock from two
+  Louisiana estuaries, Calcasieu Lake (CL) and Vermilion Bay (VB), outplanted
+  together at Grand Isle, Louisiana
+original_assembly: "GCF_002022765.2"
 
-chemistry: null          # assay_chemistry.yaml: wgbs | emseq | pbat | rrbs | medip | mbd | rnaseq | wgs | lcwgs | poolseq | radseq
-library_layout: null     # paired | single | mixed
-platform: null
+chemistry: rrbs
+library_layout: paired
+platform: "HiSeq X Five"
 
 samples:
-  n_runs: null
-  n_libraries: null
-  sample_unit: null      # sample_unit.yaml
+  n_runs: 40
+  n_libraries: 40
+  sample_unit: individual
   pool_size: null
-  tissues: []            # tissue.yaml
-  life_stages: []        # life_stage.yaml
-  sexes_recorded: null
+  tissues: [gill]
+  life_stages: [adult]
+  sexes_recorded: false
   ploidy: []
 
 paired_rnaseq:
-  relationship: unknown  # rnaseq_relationship.yaml
-  bioproject: null
-  notes: null
+  relationship: same_animals
+  bioproject: "PRJNA604121"
+  notes: >-
+    40 single-end 3' Tag-seq libraries (HiSeq 2500), one per methylation
+    library and sharing its BioSample. Counts come from transcript 3' ends, so
+    the RNA-seq workflow runs with tag_seq = true.
 
-# One entry per design factor; factor_standardized is a stressor.yaml term.
-factors: []
+factors:
+  - factor_id: infection
+    factor_original: >-
+      Perkinsus marinus infection intensity, hypnospores per g wet tissue:
+      A = very light (<=1,000), B = light (1,001-10,000),
+      C = moderate (10,001-100,000), D = moderate-heavy (>100,000)
+    factor_standardized: perkinsus_dermo
+    levels: ["A", "B", "C", "D"]
+    reference_level: "A"
+  - factor_id: population
+    factor_original: "Broodstock source estuary: CL = Calcasieu Lake, VB = Vermilion Bay"
+    factor_standardized: genotype_or_population
+    levels: ["CL", "VB"]
+    reference_level: null
 
-goals: []
+differential:
+  models:
+    - id: infection
+      formula: "~ population + infection"
+      test: [infection]
+      note: >-
+        Population is a blocking factor. The paper ignored it and compared C and
+        D together with A, leaving out B.
+
+goals: [1, 2]
 
 data_availability:
-  raw_data_available: null
-  fastq_size_gb: null
-  published_dml_dmr_tables: null
-  access_notes: null
+  raw_data_available: true
+  fastq_size_gb: 30.1
+  published_dml_dmr_tables: true
+  access_notes: >-
+    fastq_size_gb is the bisulfite libraries only; the Tag-seq adds 3.6 GB. The
+    runs were submitted as coordinate-sorted BAMs (GL01_sorted.bam, ...), so the
+    FASTQ are probably the authors' trimmed and mapped reads, not the raw
+    reads. Gene-level expression and methylation results are in the paper's
+    supplementary Data Sheets 2-4 (figshare 12787865, 12787868, 12787871).
 
-quality_flags: []        # quality_flags.yaml
-limitations: null
+quality_flags: [rrbs_subset, no_spike_in, design_from_paper, sex_unknown]
+limitations: >-
+  Infection was acquired naturally in the field and measured once, at sampling,
+  so infection class is an observed state, not an assigned treatment: cause and
+  consequence of infection cannot be separated. Sequencing depth is very uneven
+  (0.1 to 60.8 million read pairs per bisulfite library; seven libraries have
+  fewer than 2 million), so several libraries may fail the QC gate. Because the
+  deposit appears to hold only mapped reads, mapping efficiency will look better
+  than it was for the raw libraries. The libraries are epiGBS with AseI and NsiI,
+  not MspI RRBS, so they cover a different CpG subset from MspI studies.
 
 provenance:
   registered_by: "Steven Roberts"
   date_registered: "2026-12-15"
-  curation_notes: null
-  source_links: []
+  curation_notes: >-
+    Chemistry: the deposit says RRBS; the paper describes epiGBS (AseI + NsiI
+    double digest, methylated adapters, 300-600 bp size selection). rrbs is the
+    closest vocabulary term, and like the authors it does not deduplicate. Its
+    Trim Galore --rrbs preset assumes MspI end repair and may trim 2 bp more than
+    needed. Directional: in the first reads of two libraries read 1 has 0.3-0.5%
+    C. Reads are up to 142 bp, although the paper says 100 bp paired-end.
+    Infection class and parasite counts are from the BioSamples. Population is
+    from the authors' Data Sheet 1 (design.tsv), whose oyster IDs, infection
+    classes and counts match the BioSamples for all 40 animals; the CL and VB
+    names are expanded from the two estuaries named in the paper. GV11 is oyster
+    3-VB-10 in both sources. Life stage is from the deposit ("adult gill tissue",
+    18 months). No spike-in or conversion rate is mentioned in the paper. The
+    authors left one high-infection library out of their methylation comparison
+    for poor sequence quality and do not name it.
+  source_links:
+    - "https://www.ebi.ac.uk/ena/browser/view/PRJNA604121"
+    - "https://doi.org/10.3389/fmars.2020.00598"
+    - "https://api.figshare.com/v2/articles/12787862"
