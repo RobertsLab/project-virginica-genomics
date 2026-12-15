@@ -3,7 +3,7 @@
 study_id: JOHNSON2020_DERMO_RRBS
 accession: PRJNA604121
 part: null
-stage: claimed
+stage: registered
 profile: klone
 machine: klone
 claimed_by: Steven Roberts
@@ -15,3 +15,8 @@ history:
   date: '2026-12-15'
   machine: klone
   note: null
+- stage: registered
+  date: '2026-12-15'
+  machine: klone
+  note: YAML, design table and RRBS + Tag-seq sample sheets from ENA; metadata prepared
+    off-cluster
