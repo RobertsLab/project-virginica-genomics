@@ -12,6 +12,7 @@ import hashlib
 import io
 import json
 import os
+import shlex
 import shutil
 import sys
 import urllib.error
@@ -343,15 +344,16 @@ def test_cli_plan_then_mirror(repo, ena, tmp_path, monkeypatch):
 
 S3 = "https://sra-pub-run-odp.s3.amazonaws.com/sra"
 
-FAKE_FASTERQ = """#!{python}
-import json, sys
+# The fake is a Python script started by a /bin/sh wrapper: a #! line cannot
+# hold an interpreter path with spaces (such as a venv under "Application Support").
+FAKE_FASTERQ = """import json, sys
 from pathlib import Path
 args = sys.argv[1:]
 out = Path(args[args.index("--outdir") + 1])
 sra = Path(args[-1])
 out.mkdir(parents=True, exist_ok=True)
 for suffix, text in json.loads(sra.read_text()).items():
-    (out / f"{{sra.stem}}{{suffix}}.fastq").write_text(text)
+    (out / f"{sra.stem}{suffix}.fastq").write_text(text)
 """
 
 
@@ -389,7 +391,8 @@ def ncbi(ena, monkeypatch, tmp_path):
     kit = tmp_path / "sratoolkit"
     (kit / "bin").mkdir(parents=True)
     tool = kit / "bin" / "fasterq-dump"
-    tool.write_text(FAKE_FASTERQ.format(python=sys.executable))
+    (kit / "bin" / "fasterq-dump.py").write_text(FAKE_FASTERQ)
+    tool.write_text(f'#!/bin/sh\nexec {shlex.quote(sys.executable)} "$0.py" "$@"\n')
     tool.chmod(0o755)
     monkeypatch.setenv("WHALE_SRATOOLKIT", str(kit))
     monkeypatch.delenv("WHALE_PIGZ", raising=False)
