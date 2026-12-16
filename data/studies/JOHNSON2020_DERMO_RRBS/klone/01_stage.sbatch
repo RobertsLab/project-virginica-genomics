@@ -34,6 +34,6 @@ retry whale fetch-fastq --study "$STUDY"
 # Not --mark-staged: it commits and pushes in one step, so it cannot be repeated
 # if only the push fails.
 if grep -q '^stage: registered' "data/studies/$STUDY/status.yaml"; then
-    whale set-status fastq_staged --no-push --note "40 files, 30.1 GB, MD5 verified"
+    whale set-status --stage fastq_staged --no-push --note "80 files, 30.1 GB, MD5 verified"
 fi
 RETRY_MAX=20 RETRY_WAIT=60 retry git push --quiet origin "$BRANCH"
