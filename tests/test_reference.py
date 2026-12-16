@@ -14,7 +14,13 @@ from click.testing import CliRunner
 
 import whale.reference as ref
 from whale.cli import main
-from whale.reference import ReferenceError, build_features, check_bundle, fetch_bundle
+from whale.reference import (
+    ReferenceError,
+    build_features,
+    build_tx2gene,
+    check_bundle,
+    fetch_bundle,
+)
 
 ACC, FOLDER = "GCF_002022765.2", "GCF_002022765.2_C_virginica-3.0"
 PARENT = "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/022/765/"
@@ -85,6 +91,16 @@ def test_build_features(tmp_path):
     assert long == [("chr1", 0, 220, "1", ".", "+"), ("chr1", 0, 1190, "2", ".", "-")]
     assert [(r[0], r[1], r[2]) for r in f["intergenic"]] == [("chr1", 0, 20), ("chr1", 120, 150),
                                                               ("chr1", 190, 200), ("chr2", 0, 100)]
+
+
+def test_tx2gene_without_transcript_rows(tmp_path):
+    """C. virginica Release 100 has gene and exon rows only."""
+    gtf = tmp_path / "g.gtf"
+    expected = [("XM_1.1", "1"), ("XM_2.1", "1"), ("XR_3.1", "2")]
+    gtf.write_text(_gtf())
+    assert build_tx2gene(gtf) == expected
+    gtf.write_text("".join(ln for ln in _gtf().splitlines(keepends=True) if "\ttranscript\t" not in ln))
+    assert build_tx2gene(gtf) == expected
 
 
 def test_gtf_sequence_missing_from_genome(tmp_path):
