@@ -93,6 +93,10 @@ squeue -u $USER
 tail -f /gscratch/srlab/$USER/whale/logs/whale-JOHNSON2020-rrbs-*.out
 ```
 
+Expect `Tunnel connection failed: 503` lines while staging: klone's proxy drops
+some connections to ENA. The job waits 5 minutes and repeats until every file is
+verified.
+
 After a failure, fix the cause and submit the same script again. Downloads skip
 what is already verified, and the workflows resume their own last run. A later
 job that was waiting on the failed one never starts: `scancel` it and submit it
