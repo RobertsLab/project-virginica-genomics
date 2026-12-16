@@ -288,12 +288,16 @@ def write_bed(rows: list[tuple], path: Path) -> None:
 
 
 def build_tx2gene(gtf: Path) -> list[tuple[str, str]]:
-    """(transcript_id, NCBI GeneID) for every GTF transcript feature, sorted, unique."""
+    """(transcript_id, NCBI GeneID) for every transcript in the GTF, sorted, unique.
+
+    Exon rows are read too: older RefSeq annotations (C. virginica Release 100)
+    have no transcript rows, and exons carry the same two IDs.
+    """
     pairs = set()
     with open(gtf) as fh:
         for line in fh:
             f = line.rstrip("\n").split("\t")
-            if line.startswith("#") or len(f) < 9 or f[2] != "transcript":
+            if line.startswith("#") or len(f) < 9 or f[2] not in ("transcript", "exon"):
                 continue
             a = _attrs(f[8])
             if a.get("transcript_id") and a.get("GeneID"):
