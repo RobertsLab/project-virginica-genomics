@@ -3,7 +3,7 @@
 study_id: JOHNSON2020_DERMO_RRBS
 accession: PRJNA604121
 part: null
-stage: registered
+stage: fastq_staged
 profile: klone
 machine: klone
 claimed_by: Steven Roberts
@@ -20,3 +20,7 @@ history:
   machine: klone
   note: YAML, design table and RRBS + Tag-seq sample sheets from ENA; metadata prepared
     off-cluster
+- stage: fastq_staged
+  date: '2026-12-16'
+  machine: klone
+  note: 80 files, 30.1 GB, MD5 verified
