@@ -1,0 +1,158 @@
+# Written by `whale record-run` from this study's qc_summary.tsv; read by the dashboard.
+study_id: JOHNSON2020_DERMO_RRBS
+part: null
+generated_on: '2026-12-16'
+nextflow_run: rrbs_44265073
+commit: 4e28b0ca2599af93fdd812c918d5ad642df50758
+genome_assembly: GCF_002022765.2
+chemistry: rrbs
+snp_mask: null
+libraries: 40
+passed: 0
+failed:
+- sample_id: SRR10993892
+  reasons: 65043 CpGs at >=5x < 1000000
+- sample_id: SRR10993893
+  reasons: 16408 CpGs at >=5x < 1000000
+- sample_id: SRR10993894
+  reasons: 319141 CpGs at >=5x < 1000000
+- sample_id: SRR10993895
+  reasons: 212993 CpGs at >=5x < 1000000
+- sample_id: SRR10993896
+  reasons: 150380 CpGs at >=5x < 1000000
+- sample_id: SRR10993897
+  reasons: 385313 CpGs at >=5x < 1000000
+- sample_id: SRR10993898
+  reasons: 145377 CpGs at >=5x < 1000000
+- sample_id: SRR10993899
+  reasons: conversion 81.15% < 98.0%; 356805 CpGs at >=5x < 1000000
+- sample_id: SRR10993900
+  reasons: 346366 CpGs at >=5x < 1000000
+- sample_id: SRR10993901
+  reasons: 439658 CpGs at >=5x < 1000000
+- sample_id: SRR10993902
+  reasons: conversion 93.742% < 98.0%; 350970 CpGs at >=5x < 1000000
+- sample_id: SRR10993903
+  reasons: 298072 CpGs at >=5x < 1000000
+- sample_id: SRR10993904
+  reasons: 438292 CpGs at >=5x < 1000000
+- sample_id: SRR10993905
+  reasons: 45085 CpGs at >=5x < 1000000
+- sample_id: SRR10993906
+  reasons: conversion 95.104% < 98.0%; 205139 CpGs at >=5x < 1000000
+- sample_id: SRR10993907
+  reasons: 137786 CpGs at >=5x < 1000000
+- sample_id: SRR10993908
+  reasons: conversion 97.648% < 98.0%; 42857 CpGs at >=5x < 1000000
+- sample_id: SRR10993909
+  reasons: conversion 94.847% < 98.0%; 505856 CpGs at >=5x < 1000000
+- sample_id: SRR10993910
+  reasons: 412359 CpGs at >=5x < 1000000
+- sample_id: SRR10993911
+  reasons: conversion 10.065% < 98.0%; 875875 CpGs at >=5x < 1000000
+- sample_id: SRR10993912
+  reasons: conversion 93.061% < 98.0%; 200302 CpGs at >=5x < 1000000
+- sample_id: SRR10993913
+  reasons: 169089 CpGs at >=5x < 1000000
+- sample_id: SRR10993914
+  reasons: conversion 96.449% < 98.0%; 415635 CpGs at >=5x < 1000000
+- sample_id: SRR10993915
+  reasons: 516594 CpGs at >=5x < 1000000
+- sample_id: SRR10993916
+  reasons: 326901 CpGs at >=5x < 1000000
+- sample_id: SRR10993917
+  reasons: 401194 CpGs at >=5x < 1000000
+- sample_id: SRR10993918
+  reasons: conversion 80.941% < 98.0%; 444374 CpGs at >=5x < 1000000
+- sample_id: SRR10993919
+  reasons: 363453 CpGs at >=5x < 1000000
+- sample_id: SRR10993920
+  reasons: 427666 CpGs at >=5x < 1000000
+- sample_id: SRR10993921
+  reasons: 350674 CpGs at >=5x < 1000000
+- sample_id: SRR10993922
+  reasons: 217894 CpGs at >=5x < 1000000
+- sample_id: SRR10993923
+  reasons: 336935 CpGs at >=5x < 1000000
+- sample_id: SRR10993924
+  reasons: 329986 CpGs at >=5x < 1000000
+- sample_id: SRR10993925
+  reasons: 484156 CpGs at >=5x < 1000000
+- sample_id: SRR10993926
+  reasons: 239968 CpGs at >=5x < 1000000
+- sample_id: SRR10993927
+  reasons: 191678 CpGs at >=5x < 1000000
+- sample_id: SRR10993928
+  reasons: 228796 CpGs at >=5x < 1000000
+- sample_id: SRR10993929
+  reasons: 179842 CpGs at >=5x < 1000000
+- sample_id: SRR10993930
+  reasons: 392822 CpGs at >=5x < 1000000
+- sample_id: SRR10993931
+  reasons: 349693 CpGs at >=5x < 1000000
+qc:
+  mapping_pct:
+    n: 40
+    median: 95.65
+    mean: 95.7
+    min: 93.4
+    max: 97.8
+    sd: 0.8
+  duplication_pct: null
+  conversion_pct:
+    n: 40
+    median: 99.49
+    mean: 95.64
+    min: 10.06
+    max: 99.66
+    sd: 14.51
+  cpgs_5x:
+    n: 40
+    median: 333460.5
+    mean: 307935.67
+    min: 16408.0
+    max: 875875.0
+    sd: 162132.23
+  mean_depth:
+    n: 40
+    median: 38.03
+    mean: 54.86
+    min: 3.22
+    max: 264.13
+    sd: 53.65
+cpg_methylation_pct: null
+by_factor:
+- factor_id: infection
+  column: infection
+  reference_level: A
+  levels:
+  - level: A
+    n: 0
+  - level: B
+    n: 0
+  - level: C
+    n: 0
+  - level: D
+    n: 0
+- factor_id: population
+  column: population
+  reference_level: None
+  levels:
+  - level: CL
+    n: 0
+  - level: VB
+    n: 0
+by_condition:
+- condition: A
+  n: 0
+- condition: B
+  n: 0
+- condition: C
+  n: 0
+- condition: D
+  n: 0
+methylomes:
+  files: 440
+  bytes: 341638350
+  on_data_host: true
+  url: https://gannet.fish.washington.edu/v1_web/project-virginica-genomics/methylomes/JOHNSON2020_DERMO_RRBS/
