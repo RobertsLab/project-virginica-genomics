@@ -12,26 +12,26 @@
     "swap_mates": [],
     "qc_min_mapping": 20.0,
     "qc_min_conversion": 98.0,
-    "qc_min_cpgs_5x": 1000000,
+    "qc_min_cpgs_5x": 100000,
     "snp_mask": null,
     "deduplicate": false,
     "profile": "klone",
     "nextflow_version": "26.10.8",
-    "run_name": "rrbs_44265073",
-    "commit": "4e28b0ca2599af93fdd812c918d5ad642df50758",
+    "run_name": "rrbs_44337764",
+    "commit": "a0f98e371b143917e4685f98dc8e756cd556e66c",
     "session": "1fc53bcc-0e9a-4180-8d59-d5fba48a528a"
   },
   "tool_versions": {
-    "TRIM_GALORE": {
-      "trim_galore": "0.6.10"
-    },
     "FASTQC": {
       "fastqc": "0.12.1"
     },
-    "BISMARK_METHYLATION_EXTRACTOR": {
-      "bismark": "v0.24.2"
+    "TRIM_GALORE": {
+      "trim_galore": "0.6.10"
     },
     "BISMARK_ALIGN": {
+      "bismark": "v0.24.2"
+    },
+    "BISMARK_METHYLATION_EXTRACTOR": {
       "bismark": "v0.24.2"
     }
   },

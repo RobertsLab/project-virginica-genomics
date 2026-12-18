@@ -3,12 +3,12 @@
 study_id: JOHNSON2020_DERMO_RRBS
 accession: PRJNA604121
 part: null
-stage: called
+stage: summarized
 profile: klone
 machine: klone
 claimed_by: Steven Roberts
 claimed_on: '2026-12-15'
-nextflow_run: rrbs_44265073
+nextflow_run: rrbs_44337764
 notes: null
 history:
 - stage: claimed
@@ -32,3 +32,13 @@ history:
   date: '2026-12-16'
   machine: klone
   note: CpG calls for 40 libraries (run rrbs_44265073)
+- stage: qc_passed
+  date: '2026-12-18'
+  machine: klone
+  note: '28 of 40 libraries pass the QC gate; failed: SRR10993892, SRR10993893, SRR10993899,
+    SRR10993902, SRR10993905, SRR10993906, SRR10993908, SRR10993909, SRR10993911,
+    SRR10993912, SRR10993914, SRR10993918'
+- stage: summarized
+  date: '2026-12-18'
+  machine: klone
+  note: summaries committed; 440 files on gannet
