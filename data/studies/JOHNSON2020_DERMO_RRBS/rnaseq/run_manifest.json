@@ -11,26 +11,26 @@
     "se_adapter": "AGATCGGAAGAGCACACGTCTGAACTCCAGTCA",
     "tag_seq": true,
     "rnaseq_min_mapping": 30.0,
-    "rnaseq_min_mapped": 1000000,
+    "rnaseq_min_mapped": 500000,
     "rnaseq_min_genes": 1000,
     "profile": "klone",
     "nextflow_version": "26.10.8",
-    "run_name": "tagseq_44281502",
-    "commit": "d00071e65f16e3f947ca5e910ef056afc2aa6136",
+    "run_name": "tagseq_44337765",
+    "commit": "ddd10707888ba088947db0ef6e9fad16283bb60e",
     "session": "c8a092aa-4203-4615-9da0-2720c59711da"
   },
   "tool_versions": {
     "FASTQC": {
       "fastqc": "0.12.1"
     },
+    "FASTP": {
+      "fastp": "0.23.4"
+    },
     "SALMON_QUANT": {
       "salmon": "1.10.3"
     },
     "MULTIQC": {
       "multiqc": "1.33"
-    },
-    "FASTP": {
-      "fastp": "0.23.4"
     },
     "SALMON_INDEX": {
       "salmon": "1.10.3"

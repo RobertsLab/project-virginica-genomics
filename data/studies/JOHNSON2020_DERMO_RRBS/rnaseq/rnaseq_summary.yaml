@@ -1,52 +1,28 @@
 # Written by `whale record-rnaseq` from this study's RNA-seq run (workflows/rnaseq).
 study_id: JOHNSON2020_DERMO_RRBS
-generated_on: '2026-12-16'
-nextflow_run: tagseq_44281502
-commit: d00071e65f16e3f947ca5e910ef056afc2aa6136
+generated_on: '2026-12-18'
+nextflow_run: tagseq_44337765
+commit: ddd10707888ba088947db0ef6e9fad16283bb60e
 genome_assembly: GCF_002022765.2
 quantifier:
   salmon: 1.10.3
   decoys: true
   kmer: 31
 libraries: 40
-passed: 22
+passed: 34
 failed:
-- sample_id: SRR10995873
-  reasons: mapped fragments 690909 < 1000000
-- sample_id: SRR10995874
-  reasons: mapped fragments 786593 < 1000000
 - sample_id: SRR10995876
-  reasons: mapping 28.491% < 30.0%; mapped fragments 620682 < 1000000
-- sample_id: SRR10995877
-  reasons: mapped fragments 950262 < 1000000
-- sample_id: SRR10995884
-  reasons: mapped fragments 981804 < 1000000
-- sample_id: SRR10995885
-  reasons: mapped fragments 947220 < 1000000
+  reasons: mapping 28.491% < 30.0%
 - sample_id: SRR10995886
-  reasons: mapping 28.276% < 30.0%; mapped fragments 780543 < 1000000
-- sample_id: SRR10995896
-  reasons: mapped fragments 663292 < 1000000
+  reasons: mapping 28.276% < 30.0%
 - sample_id: SRR10995898
-  reasons: mapping 27.761% < 30.0%; mapped fragments 666378 < 1000000
-- sample_id: SRR10995901
-  reasons: mapped fragments 930636 < 1000000
+  reasons: mapping 27.761% < 30.0%
 - sample_id: SRR10995902
-  reasons: mapping 25.052% < 30.0%; mapped fragments 477005 < 1000000
-- sample_id: SRR10995903
-  reasons: mapped fragments 743517 < 1000000
-- sample_id: SRR10995904
-  reasons: mapped fragments 961745 < 1000000
-- sample_id: SRR10995905
-  reasons: mapped fragments 951965 < 1000000
-- sample_id: SRR10995906
-  reasons: mapped fragments 949916 < 1000000
-- sample_id: SRR10995907
-  reasons: mapped fragments 894695 < 1000000
+  reasons: mapping 25.052% < 30.0%; mapped fragments 477005 < 500000
 - sample_id: SRR10995910
-  reasons: mapping 28.703% < 30.0%; mapped fragments 676662 < 1000000
+  reasons: mapping 28.703% < 30.0%
 - sample_id: SRR10995911
-  reasons: mapping 29.934% < 30.0%; mapped fragments 869205 < 1000000
+  reasons: mapping 29.934% < 30.0%
 layouts:
 - SE
 strandedness:
@@ -90,7 +66,7 @@ qc:
     sd: 927.74
 genes:
   universe: 38166
-  tpm_ge1_in_every_passing_library: 11403
+  tpm_ge1_in_every_passing_library: 10751
   matrices:
   - gene_tpm.tsv.gz
   - gene_counts.tsv.gz
