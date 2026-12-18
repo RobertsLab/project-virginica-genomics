@@ -41,11 +41,18 @@ require_study_branch() {
 }
 
 # Both workflows launch from this folder, so a bare -resume could pick up the
-# other one's run. Resume the last run whose name starts with "<prefix>_".
+# other one's run. Resume by session ID (history column 6): given a run name,
+# Nextflow resumed the latest session instead, so a methylation rerun took the
+# Tag-seq cache. A session belongs to the workflow whose run first used it;
+# resume the latest run of "<prefix>_" whose session belongs to that prefix.
 resume_args() {
     local last=""
     if [ -f .nextflow/history ]; then
-        last=$(awk -F'\t' -v p="^$1_" '$3 ~ p {n=$3} END {print n}' .nextflow/history)
+        last=$(awk -F'\t' -v p="$1_" '
+            $6 !~ /^[0-9a-f-]{36}$/ {next}
+            !($6 in owner) {owner[$6] = $3}
+            index($3, p) == 1 && index(owner[$6], p) == 1 {n = $6}
+            END {print n}' .nextflow/history)
     fi
     if [ -n "$last" ]; then echo "-resume $last"; fi
 }
