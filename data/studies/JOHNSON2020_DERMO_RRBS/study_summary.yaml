@@ -1,0 +1,181 @@
+# Written by `whale record-run` from this study's qc_summary.tsv; read by the dashboard.
+study_id: JOHNSON2020_DERMO_RRBS
+part: null
+generated_on: '2026-12-18'
+nextflow_run: rrbs_44337764
+commit: a0f98e371b143917e4685f98dc8e756cd556e66c
+genome_assembly: GCF_002022765.2
+chemistry: rrbs
+snp_mask: null
+libraries: 40
+passed: 28
+failed:
+- sample_id: SRR10993892
+  reasons: 65043 CpGs at >=5x < 100000
+- sample_id: SRR10993893
+  reasons: 16408 CpGs at >=5x < 100000
+- sample_id: SRR10993899
+  reasons: conversion 81.15% < 98.0%
+- sample_id: SRR10993902
+  reasons: conversion 93.742% < 98.0%
+- sample_id: SRR10993905
+  reasons: 45085 CpGs at >=5x < 100000
+- sample_id: SRR10993906
+  reasons: conversion 95.104% < 98.0%
+- sample_id: SRR10993908
+  reasons: conversion 97.648% < 98.0%; 42857 CpGs at >=5x < 100000
+- sample_id: SRR10993909
+  reasons: conversion 94.847% < 98.0%
+- sample_id: SRR10993911
+  reasons: conversion 10.065% < 98.0%
+- sample_id: SRR10993912
+  reasons: conversion 93.061% < 98.0%
+- sample_id: SRR10993914
+  reasons: conversion 96.449% < 98.0%
+- sample_id: SRR10993918
+  reasons: conversion 80.941% < 98.0%
+qc:
+  mapping_pct:
+    n: 40
+    median: 95.65
+    mean: 95.7
+    min: 93.4
+    max: 97.8
+    sd: 0.8
+  duplication_pct: null
+  conversion_pct:
+    n: 40
+    median: 99.49
+    mean: 95.64
+    min: 10.06
+    max: 99.66
+    sd: 14.51
+  cpgs_5x:
+    n: 40
+    median: 333460.5
+    mean: 307935.67
+    min: 16408.0
+    max: 875875.0
+    sd: 162132.23
+  mean_depth:
+    n: 40
+    median: 38.03
+    mean: 54.86
+    min: 3.22
+    max: 264.13
+    sd: 53.65
+cpg_methylation_pct:
+  n: 28
+  median: 15.5
+  mean: 15.66
+  min: 13.04
+  max: 20.3
+  sd: 1.94
+by_factor:
+- factor_id: infection
+  column: infection
+  reference_level: A
+  levels:
+  - level: A
+    n: 11
+    median: 16.21
+    mean: 16.03
+    min: 13.22
+    max: 20.3
+    sd: 2.23
+  - level: B
+    n: 5
+    median: 15.29
+    mean: 15.83
+    min: 13.51
+    max: 19.17
+    sd: 2.08
+  - level: C
+    n: 6
+    median: 15.34
+    mean: 15.76
+    min: 14.14
+    max: 19.47
+    sd: 2.01
+  - level: D
+    n: 6
+    median: 15.16
+    mean: 14.74
+    min: 13.04
+    max: 16.07
+    sd: 1.24
+- factor_id: population
+  column: population
+  reference_level: None
+  levels:
+  - level: CL
+    n: 17
+    median: 15.6
+    mean: 16.04
+    min: 13.65
+    max: 19.47
+    sd: 1.71
+  - level: VB
+    n: 11
+    median: 14.21
+    mean: 15.07
+    min: 13.04
+    max: 20.3
+    sd: 2.21
+by_condition:
+- condition: A
+  n: 11
+  median: 16.21
+  mean: 16.03
+  min: 13.22
+  max: 20.3
+  sd: 2.23
+- condition: B
+  n: 5
+  median: 15.29
+  mean: 15.83
+  min: 13.51
+  max: 19.17
+  sd: 2.08
+- condition: C
+  n: 6
+  median: 15.34
+  mean: 15.76
+  min: 14.14
+  max: 19.47
+  sd: 2.01
+- condition: D
+  n: 6
+  median: 15.16
+  mean: 14.74
+  min: 13.04
+  max: 16.07
+  sd: 1.24
+genes:
+  universe: 39505
+  min_cpgs: 5
+  gene_body:
+    covered_in_all: 6234
+    meth_pct:
+      n: 6234
+      median: 9.42
+      mean: 21.52
+      min: 0.03
+      max: 94.72
+      sd: 24.85
+    methylated_ge_50pct: 1086
+  promoter:
+    covered_in_all: 582
+    meth_pct:
+      n: 582
+      median: 0.28
+      mean: 4.3
+      min: 0.03
+      max: 86.81
+      sd: 13.44
+    methylated_ge_50pct: 19
+methylomes:
+  files: 440
+  bytes: 341638350
+  on_data_host: true
+  url: https://gannet.fish.washington.edu/v1_web/project-virginica-genomics/methylomes/JOHNSON2020_DERMO_RRBS/
